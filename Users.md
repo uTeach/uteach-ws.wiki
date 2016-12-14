@@ -25,12 +25,16 @@ Response:
 
 ```json
 {
-  "id": 2,
+  "id": 4,
   "name": "charly",
-  "email": "asd@gmail.com",
+  "email": "asd2@gmail.com",
   "gender": "male",
   "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": "/pictures/original/missing.png"
+  "picture": {
+    "large": null,
+    "medium": null,
+    "thumb": null
+  }
 }
 ```
 
@@ -56,12 +60,16 @@ Response:
 
 ```json
 {
-  "id": 2,
+  "id": 4,
   "name": "charly",
-  "email": "asd@gmail.com",
+  "email": "asd2@gmail.com",
   "gender": "male",
   "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": "/pictures/original/missing.png"
+  "picture": {
+    "large": null,
+    "medium": null,
+    "thumb": null
+  }
 }
 ```
 
@@ -75,12 +83,16 @@ Response:
 
 ```json
 {
-  "id": 2,
+  "id": 4,
   "name": "charly",
-  "email": "asd@gmail.com",
+  "email": "asd2@gmail.com",
   "gender": "male",
   "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": "/pictures/original/missing.png"
+  "picture": {
+    "large": null,
+    "medium": null,
+    "thumb": null
+  }
 }
 ```
 
@@ -104,20 +116,26 @@ Response:
 ```json
 [
   {
-    "id": 2,
-    "name": "charly",
-    "email": "asd@gmail.com",
-    "gender": "male",
-    "birthday": "2012-04-23T18:25:43.511Z",
-    "picture": "/pictures/original/missing.png"
+  "id": 4,
+  "name": "charly",
+  "email": "asd2@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "picture": {
+    "large": null,
+    "medium": null,
+    "thumb": null
   },
   {
-    "id": 3,
-    "name": "jhon",
-    "email": "jhon@gmail.com",
-    "gender": "male",
-    "birthday": "2012-04-23T18:25:43.511Z",
-    "picture": "/pictures/original/missing.png"
+  "id": 5,
+  "name": "jhon",
+  "email": "asd3@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "picture": {
+    "large": null,
+    "medium": null,
+    "thumb": null
   }
 ]
 
