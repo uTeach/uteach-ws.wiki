@@ -64,3 +64,22 @@ Response:
   "picture": "/pictures/original/missing.png"
 }
 ```
+
+> GET to see user's info
+
+URL: /users/$id
+
+Auth: Required
+
+Response:
+
+```json
+{
+  "id": 2,
+  "name": "charly",
+  "email": "asd@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "picture": "/pictures/original/missing.png"
+}
+```
