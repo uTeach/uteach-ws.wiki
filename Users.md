@@ -1,4 +1,5 @@
 
+
 # Users
 
 > POST to create account
@@ -116,27 +117,28 @@ Response:
 ```json
 [
   {
-  "id": 4,
-  "name": "charly",
-  "email": "asd2@gmail.com",
-  "gender": "male",
-  "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": {
-    "large": null,
-    "medium": null,
-    "thumb": null
-  },
-  {
-  "id": 5,
-  "name": "jhon",
-  "email": "asd3@gmail.com",
-  "gender": "male",
-  "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": {
-    "large": null,
-    "medium": null,
-    "thumb": null
-  }
+	  "id": 4,
+	  "name": "charly",
+	  "email": "asd2@gmail.com",
+	  "gender": "male",
+	  "birthday": "2012-04-23T18:25:43.511Z",
+	  "picture": {
+	    "large": null,
+	    "medium": null,
+	    "thumb": null
+	  }
+	},
+	{
+	  "id": 5,
+	  "name": "jhon",
+	  "email": "asd3@gmail.com",
+	  "gender": "male",
+	  "birthday": "2012-04-23T18:25:43.511Z",
+	  "picture": {
+	    "large": null,
+	    "medium": null,
+	    "thumb": null
+	  }
   }
 ]
 
