@@ -83,3 +83,42 @@ Response:
   "picture": "/pictures/original/missing.png"
 }
 ```
+
+> GET to see all users
+
+URL: /users
+
+Auth: Required
+
+Permitted params:
+
+```json
+{
+	"page": 1,
+        "per": 1
+}
+```
+
+Response:
+
+```json
+[
+{
+  "id": 2,
+  "name": "charly",
+  "email": "asd@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "picture": "/pictures/original/missing.png"
+},
+{
+  "id": 3,
+  "name": "jhon",
+  "email": "jhon@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "picture": "/pictures/original/missing.png"
+}
+]
+
+```
