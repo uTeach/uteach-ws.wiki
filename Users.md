@@ -3,6 +3,10 @@
 
 > POST to create account
 
+URL: /users
+
+Auth: Not required
+
 Expected params:
 
 ```json
@@ -15,6 +19,37 @@ Expected params:
 }
 
 Also accepts "picture" as image file
+```
+
+Response:
+
+```json
+{
+  "id": 2,
+  "name": "charly",
+  "email": "asd@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "picture": "/pictures/original/missing.png"
+}
+```
+
+> PUT to update user
+
+URL: /users/$id
+
+Auth: Required
+
+Permitted params:
+
+```json
+{
+	"email": "asd@gmail.com",
+	"name": "charly",
+	"password": "secret",
+	"gender": "male",
+	"birthday": "2012-04-23T18:25:43.511Z"
+}
 ```
 
 Response:
