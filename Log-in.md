@@ -22,8 +22,8 @@ Response:
 ```json
 {
   "id": 2,
-  "name": "charly",
-  "email": "asd@gmail.com",
+  "name": "juancho",
+  "email": "juancho@aguanteelmonotributo.com",
   "gender": "male",
   "birthday": "2012-04-23T18:25:43.511Z",
   "picture": "/pictures/original/missing.png"
