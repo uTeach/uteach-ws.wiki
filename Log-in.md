@@ -11,7 +11,7 @@ Expected params:
 
 ```json
 {
-	"grant_type": "assertion",
+  "grant_type": "assertion",
   "assertion": "token" 
 }
 
@@ -40,8 +40,8 @@ Permitted params:
 
 ```json
 {
-	"grant_type": "password",
-	"password": "secret",
+  "grant_type": "password",
+  "password": "secret",
   "username": "asd@gmail.com"
 }
 ```
