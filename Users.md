@@ -70,6 +70,15 @@ Response:
     "large": null,
     "medium": null,
     "thumb": null
+  },
+  "expertise": {
+    "value": 0,
+    "color": "white",
+    "picture": {
+      "large": null,
+      "medium": null,
+      "thumb": null
+     }
   }
 }
 ```
@@ -93,6 +102,15 @@ Response:
     "large": null,
     "medium": null,
     "thumb": null
+  },
+  "expertise": {
+    "value": 0,
+    "color": "white",
+    "picture": {
+      "large": null,
+      "medium": null,
+      "thumb": null
+     }
   }
 }
 ```
@@ -130,7 +148,7 @@ Response:
 	},
 	{
 	  "id": 5,
-	  "name": "jhon",
+	  "name": "john",
 	  "email": "asd3@gmail.com",
 	  "gender": "male",
 	  "birthday": "2012-04-23T18:25:43.511Z",
@@ -138,7 +156,16 @@ Response:
 	    "large": null,
 	    "medium": null,
 	    "thumb": null
-	  }
+	  },
+          "expertise": {
+            "value": 0,
+            "color": "white",
+            "picture": {
+              "large": null,
+              "medium": null,
+              "thumb": null
+            }
+          }
   }
 ]
 
