@@ -183,7 +183,7 @@ Response:
     		"medium": null,
     		"thumb": null
     	}
-		}
+    }
   }
 ]
 
