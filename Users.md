@@ -153,7 +153,16 @@ Response:
 	    "large": null,
 	    "medium": null,
 	    "thumb": null
-	  }
+	  },
+		"expertise": {
+			"value": 0,
+			"color": "white",
+			"picture": {
+				"large": null,
+				"medium": null,
+				"thumb": null
+			}
+		}
 	},
 	{
 	  "id": 5,
@@ -166,15 +175,15 @@ Response:
 	    "medium": null,
 	    "thumb": null
 	  },
-          "expertise": {
-            "value": 0,
-            "color": "white",
-            "picture": {
-              "large": null,
-              "medium": null,
-              "thumb": null
-            }
-          }
+		"expertise": {
+    	"value": 0,
+  		"color": "white",
+    	"picture": {
+    		"large": null,
+    		"medium": null,
+    		"thumb": null
+    	}
+		}
   }
 ]
 
