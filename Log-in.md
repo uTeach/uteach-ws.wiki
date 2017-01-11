@@ -19,8 +19,6 @@ Expected params:
 
 Response:
 
-** CORREGIR **
-
 ```json
 {
   "access_token": "f148ed1ece66589c3f637745cdae345c94a66c0be31b19abeb098edc155b298a",
