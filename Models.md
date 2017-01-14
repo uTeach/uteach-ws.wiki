@@ -1,4 +1,4 @@
-> User model
+### User
 
 ```json
 {
