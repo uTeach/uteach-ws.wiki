@@ -17,12 +17,9 @@
   "class_cost": 0,
   "subjects": [
     {
-      "id": 1,
-      "name": "test_subject"
-    },
-    {
       "id": 2,
-      "name": "math"
+      "name": "math",
+      "level": "elementary"
     }
   ],
   "expertise": {
