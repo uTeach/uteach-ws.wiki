@@ -73,11 +73,6 @@ Permitted params:
 }
 ```
 
-Response:
+Response(array):
 
-```json
-[
-"https://github.com/uTeach/uteach-ws/wiki/Models#user"
-]
-
-```
+https://github.com/uTeach/uteach-ws/wiki/Models#user
