@@ -24,29 +24,7 @@ Also accepts "picture" as image file
 
 Response:
 
-```json
-{
-  "id": 4,
-  "name": "charly",
-  "email": "asd2@gmail.com",
-  "gender": "male",
-  "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": {
-    "large": null,
-    "medium": null,
-    "thumb": null
-  },
-  "expertise": {
-    "value": 0,
-    "color": "white",
-    "picture": {
-      "large": null,
-      "medium": null,
-      "thumb": null
-     }
-  }
-}
-```
+https://github.com/uTeach/uteach-ws/wiki/Models#user
 
 > PUT to update user
 
@@ -68,29 +46,7 @@ Permitted params:
 
 Response:
 
-```json
-{
-  "id": 4,
-  "name": "charly",
-  "email": "asd2@gmail.com",
-  "gender": "male",
-  "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": {
-    "large": null,
-    "medium": null,
-    "thumb": null
-  },
-  "expertise": {
-    "value": 0,
-    "color": "white",
-    "picture": {
-      "large": null,
-      "medium": null,
-      "thumb": null
-     }
-  }
-}
-```
+https://github.com/uTeach/uteach-ws/wiki/Models#user
 
 > GET to see user's info
 
@@ -100,29 +56,7 @@ Auth: Required
 
 Response:
 
-```json
-{
-  "id": 4,
-  "name": "charly",
-  "email": "asd2@gmail.com",
-  "gender": "male",
-  "birthday": "2012-04-23T18:25:43.511Z",
-  "picture": {
-    "large": null,
-    "medium": null,
-    "thumb": null
-  },
-  "expertise": {
-    "value": 0,
-    "color": "white",
-    "picture": {
-      "large": null,
-      "medium": null,
-      "thumb": null
-     }
-  }
-}
-```
+https://github.com/uTeach/uteach-ws/wiki/Models#user
 
 > GET to see all users
 
@@ -143,48 +77,7 @@ Response:
 
 ```json
 [
-  {
-	  "id": 4,
-	  "name": "charly",
-	  "email": "asd2@gmail.com",
-	  "gender": "male",
-	  "birthday": "2012-04-23T18:25:43.511Z",
-	  "picture": {
-	    "large": null,
-	    "medium": null,
-	    "thumb": null
-	  },
-		"expertise": {
-			"value": 0,
-			"color": "white",
-			"picture": {
-				"large": null,
-				"medium": null,
-				"thumb": null
-			}
-		}
-	},
-	{
-	  "id": 5,
-	  "name": "john",
-	  "email": "asd3@gmail.com",
-	  "gender": "male",
-	  "birthday": "2012-04-23T18:25:43.511Z",
-	  "picture": {
-	    "large": null,
-	    "medium": null,
-	    "thumb": null
-	  },
-		"expertise": {
-    	"value": 0,
-  		"color": "white",
-    	"picture": {
-    		"large": null,
-    		"medium": null,
-    		"thumb": null
-    	}
-    }
-  }
+https://github.com/uTeach/uteach-ws/wiki/Models#user
 ]
 
 ```
