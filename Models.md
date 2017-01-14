@@ -4,7 +4,7 @@
 {
   "id": 1,
   "name": "Juan",
-  "email": "monotibuter@mail.com",
+  "email": "monotributer@mail.com",
   "gender": "male",
   "birthday": "2012-04-23T18:25:43.511Z",
   "picture": {
