@@ -12,8 +12,10 @@
     "medium": null,
     "thumb": null
   },
-  "latitude": -34.56,
-  "longitude": 45.89,
+  "location": {
+    "latitude": -34.56,
+    "longitude": 45.89
+  },
   "class_cost": 0,
   "subjects": [
     {
@@ -23,10 +25,10 @@
     }
   ],
   "expertise": {
-    "value": 0
+    "value": "A+"
   },
   "rating": {
-    "value": 1.6
+    "value": "yellow"
   }
 }
 ```
