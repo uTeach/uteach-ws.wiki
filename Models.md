@@ -1,11 +1,12 @@
 ### User
 
+Enums are signaled with their options eg "a|b|c|d", others are the primitive type shown.
 ```json
 {
   "id": 1,
   "name": "Juan",
   "email": "monotributer@mail.com",
-  "gender": "male",
+  "gender": "male|female",
   "birthday": "2012-04-23T18:25:43.511Z",
   "picture": {
     "large": null,
@@ -21,14 +22,14 @@
     {
       "id": 2,
       "name": "math",
-      "level": "elementary"
+      "level": "general|elementary|high|college"
     }
   ],
   "expertise": {
-    "value": "A+"
+    "value": "A+|A|B|C|D|E|F"
   },
   "rating": {
-    "value": "yellow"
+    "value": "yellow|orange|green|blue|purple|black"
   }
 }
 ```
