@@ -22,7 +22,7 @@ Enums are signaled with their options eg "a|b|c|d", others are the primitive typ
     {
       "id": 2,
       "name": "math",
-      "level": [
+      "levels": [
         "general|elementary|high|college",
         "general|elementary|high|college",
         "general|elementary|high|college"
