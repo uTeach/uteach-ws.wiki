@@ -29,14 +29,6 @@ Enums are signaled with their options eg "a|b|c|d", others are the primitive typ
       ]
     }
   ],
-  "pending_requests": [
-    {
-      "studentModel"
-    },
-    {
-      "studentModel"
-    }
-  ],
   "expertise": {
     "value": "A+|A|B|C|D|E|F"
   },
