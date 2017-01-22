@@ -1,10 +1,8 @@
-
-
-# Users
+# Teachers
 
 > POST to create account
 
-URL: /users
+URL: /teachers
 
 Auth: Not required
 
@@ -16,19 +14,18 @@ Expected params:
 	"name": "charly",
 	"password": "secret",
 	"gender": "male",
-	"birthday": "2012-04-23T18:25:43.511Z"
+	"birthday": "2012-04-23T18:25:43.511Z",
+  "picture": "send_in_multipart.jpg/bmp"
 }
-
-Also accepts "picture" as image file
 ```
 
 Response:
 
-https://github.com/uTeach/uteach-ws/wiki/Models#user
+https://github.com/uTeach/uteach-ws/wiki/Models#teacher
 
-> PUT to update user
+> PUT to update teacher
 
-URL: /users/$id
+URL: /teachers/$id
 
 Auth: Required
 
@@ -46,21 +43,21 @@ Permitted params:
 
 Response:
 
-https://github.com/uTeach/uteach-ws/wiki/Models#user
+https://github.com/uTeach/uteach-ws/wiki/Models#teacher
 
-> GET to see user's info
+> GET to see teacher's info
 
-URL: /users/$id
+URL: /teachers/$id
 
 Auth: Required
 
 Response:
 
-https://github.com/uTeach/uteach-ws/wiki/Models#user
+https://github.com/uTeach/uteach-ws/wiki/Models#teacher
 
-> GET to see all users
+> GET to see all teachers
 
-URL: /users
+URL: /teachers
 
 Auth: Required
 
@@ -75,4 +72,4 @@ Permitted params:
 
 Response (array):
 
-https://github.com/uTeach/uteach-ws/wiki/Models#user
+https://github.com/uTeach/uteach-ws/wiki/Models#teacher
