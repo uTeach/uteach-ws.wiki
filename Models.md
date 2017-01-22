@@ -34,7 +34,7 @@ Enums are signaled with their options eg "a|b|c|d", others are the primitive typ
     "value": "A+|A|B|C|D|E|F"
   },
   "rating": {
-    "letter": "yellow|orange|green|blue|purple|black"
+    "value": "yellow|orange|green|blue|purple|black"
   }
 }
 ```
