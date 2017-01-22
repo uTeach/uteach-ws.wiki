@@ -14,7 +14,7 @@ Expected params:
   "grant_type": "assertion",
   "assertion": "token" ,
   "user_type": "Teacher"
-  "provider": "facebook"/"google"
+  "provider": "facebook/google"
 }
 
 ```
