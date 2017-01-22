@@ -1,7 +1,7 @@
 
 # Log in
 
-> POST to log in with facebook
+> POST to log in with facebook/google
 
 URL: /oauth/token
 
@@ -12,7 +12,9 @@ Expected params:
 ```json
 {
   "grant_type": "assertion",
-  "assertion": "token" 
+  "assertion": "token" ,
+  "user_type": "Teacher"
+  "provider": "facebook"/"google"
 }
 
 ```
