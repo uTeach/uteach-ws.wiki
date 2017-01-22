@@ -1,6 +1,7 @@
-### User
+### Teacher
 
 Enums are signaled with their options eg "a|b|c|d", others are the primitive type shown.
+
 ```json
 {
   "id": 1,
@@ -33,7 +34,23 @@ Enums are signaled with their options eg "a|b|c|d", others are the primitive typ
     "value": "A+|A|B|C|D|E|F"
   },
   "rating": {
-    "value": "yellow|orange|green|blue|purple|black"
+    "letter": "yellow|orange|green|blue|purple|black"
+  }
+}
+```
+
+### Student
+
+```json
+{
+  "id": 2,
+  "name": "carlos",
+  "email": "test@gmail.com",
+  "gender": "male",
+  "birthday": "2012-04-23T18:25:43.511Z",
+  "location": {
+    "latitude": 31.22,
+    "longitude": 56.77
   }
 }
 ```
